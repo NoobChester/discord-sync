@@ -380,7 +380,7 @@ class GuildStore:
                     user_id=author_id,
                     username=str(author.get("username", author_id)),
                     global_name=author.get("global_name"),
-                    display_name=author.get("global_name") or author.get("username"),
+                    display_name=None,
                     is_bot=bool(author.get("bot", False)),
                 )
 
@@ -391,7 +391,7 @@ class GuildStore:
                         user_id=str(muid),
                         username=str(mentioned.get("username", muid)),
                         global_name=mentioned.get("global_name"),
-                        display_name=mentioned.get("global_name") or mentioned.get("username"),
+                        display_name=None,
                         is_bot=bool(mentioned.get("bot", False)),
                     )
 
