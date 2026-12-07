@@ -1,0 +1,17 @@
+# Secrets & interactive history
+.env
+.env.*
+
+# Sync state & generated Discord context
+.sync_state/
+context/
+
+# Python / uv artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+.pytest_cache/
+dist/
+build/
+*.egg-info/
